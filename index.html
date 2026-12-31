@@ -71,10 +71,14 @@ label{display:block;font-size:15px;color:var(--fraco)}label>input,label>select,l
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .casaend{min-height:0;gap:56px}address{font-style:normal;font-size:clamp(24px,2.6vw,40px);line-height:1.2;letter-spacing:-.02em;font-weight:600;white-space:pre-line}.d2 address{font-size:22px}.d2 .l{justify-self:start}
 .um .pe .l{justify-self:start;padding:0;text-align:left}.gr .pe .l{display:none}.reg{display:grid;gap:14px;border-top:1px solid var(--linha);padding-top:18px;margin-top:4px}.reg textarea{min-height:64px}
+picture{display:contents}
+@media(max-width:800px){.fila{animation:none!important;translate:none!important;width:min(calc(100% - 40px),calc(46svh*1.29));height:auto;margin:auto auto 20px;align-self:center;padding-top:20px}
+html.snap{scroll-snap-type:none}.um .ft{max-height:none;aspect-ratio:1}.um .gal img,.gr .gal img{object-fit:contain;scale:none!important;animation:none!important}.um .i{min-height:0;padding-bottom:56px}}
+.gr .gal img{object-fit:contain}
 .cta{display:grid;gap:4px;justify-items:start}
 </style></head><body>
 <div id="app">
-<header class="hero"><div class="w"><h1>Nossa casa nova</h1><p>Somos a Aline e o Lucas, montando nossa primeira casa juntos. Role a página, escolha um presente e pague com Pix, inteiro ou só uma parte.</p></div><img class="fila" src="fotos/fila.jpg" width="4102" height="900" alt="Alguns presentes da lista em fila: kit de banheiro, estante, mesa de centro, cadeiras, air fryer, batedeira e torneira"></header>
+<header class="hero"><div class="w"><h1>Nossa casa nova</h1><p>Somos a Aline e o Lucas, montando nossa primeira casa juntos. Role a página, escolha um presente e pague com Pix, inteiro ou só uma parte.</p></div><picture><source media="(max-width:800px)" srcset="fotos/fila-cel.jpg" width="1200" height="930"><img class="fila" src="fotos/fila.jpg" width="4102" height="900" alt="Alguns presentes da lista em fila: kit de banheiro, estante, mesa de centro, cadeiras, air fryer, batedeira e torneira"></picture></header>
 <div class="fixo w" id="barra"><p class="frase"><span class="so">Presentes </span>para <label class="esc" id="lc"><span></span><select id="sc" aria-label="Filtrar por cômodo"></select></label> de <label class="esc" id="lv"><span></span><select id="sv" aria-label="Filtrar por preço"></select></label> por <label class="esc" id="lo"><span></span><select id="so" aria-label="Ordenar"></select></label></p><div class="modo" role="group" aria-label="Modo de ver"><button data-m="um" aria-pressed="true">Um por vez</button><button data-m="gr" aria-pressed="false">Em grade</button><span id="pos" aria-live="off"></span></div></div>
 <main class="w um" id="lista"></main>
 <section class="livre w"><h2>Prefere dar outro valor?</h2><div><p>Mande quanto quiser. A gente usa no que a casa estiver precisando mais.</p><button class="b" id="livre">Gerar QR Code</button></div></section>
